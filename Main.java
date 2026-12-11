@@ -41,21 +41,18 @@ public class Main {
             System.out.println("Invalid choice! Please select 1-4.");
         }
         
-        switch (categoryChoice) {
+        if (categoryChoice == 1) {
+            addScienceQuestions(quiz);}
 
-            case 1:
-                addScienceQuestions(quiz);
-                break;
-            case 2:
-                addHistoryQuestions(quiz);
-                break;
-            case 3:
-                addSportsQuestions(quiz);
-                break;
-            case 4:
-                addMovieQuestions(quiz);
-                break;
-        }
+       else if (categoryChoice == 2) {
+            addHistoryQuestions(quiz);}
+
+       else if (categoryChoice == 3) {
+            addSportsQuestions(quiz);}
+        
+       else if (categoryChoice == 4) {
+            addMovieQuestions(quiz);}
+
 
         System.out.println();
         System.out.println("Let's begin!");
