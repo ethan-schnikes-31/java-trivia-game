@@ -27,18 +27,20 @@ public class Quiz {
         }
     }
 
-    public void submitAnswer(int answer) {
+    public boolean submitAnswer(int answer) {
         if(currentQuestion < questions.size()) {
-            if(questions.get(currentQuestion).isCorrect(answer)) {
-                System.out.println("Correct!");
+            
+            boolean correct = questions.get(currentQuestion).isCorrect(answer);
+            
+            if(correct) {
                 score++;
             }
-            else {
-                System.out.println("Incorrect!");
-            }
-            
+        
             currentQuestion++;
+
+            return correct;
         }
+        return false;
     }
 
     public boolean hasMoreQuestions() {
@@ -51,4 +53,24 @@ public class Quiz {
         System.out.println("Player: " + playerName);
         System.out.println("Final Score: " + score + "/" + questions.size());
     }
+
+    public Question getCurrentQuestion() {
+        if(currentQuestion < questions.size()) {
+            return questions.get(currentQuestion);
+        }
+        return null;
+    }
+
+    public int getScore() {
+        return score;
+    }
+    
+    public int getQuestionCount() {
+        return questions.size();
+    }
+
+    public int getCurrentQuestionNumber() {
+        return currentQuestion; }
+
+        
 }
