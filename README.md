@@ -3,7 +3,7 @@ Java Interactive Trivia Game
 Student Name: Ethan Schneider
 
 Project Description:
-For my final project, I plan to create an interactive Trivia Game using Java and StdDraw. The game will allow players to enter their name, choose from different trivia categories, and answer a series of multiple-choice questions.
+For my final project, I plan to create an interactive Trivia Game using Java and JavaFX. The game will allow players to enter their name, choose from different trivia categories, and answer a series of multiple-choice questions.
 
 The available categories will include:
 Sports
@@ -24,18 +24,8 @@ Display a final results screen.
 Planned Classes
 Main: Starts and runs the game.
 Question: Stores questions, answer choices, and correct answers.
-Player: Stores the player's name and score.
 Quiz: Manages questions, categories, and game progress.
 GameScreen: Handles the graphical interface, menus, and screens.
 Additional Features
 
-If time allows, I would also like to implement:
-Different difficulty levels.
-A timer for answering questions.
-Randomized questions.
-A leaderboard to save the highest scores.
-Technologies
-Java
-StdDraw
-Visual Studio Code
-Git and GitHub
+
